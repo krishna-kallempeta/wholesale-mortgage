@@ -1,0 +1,388 @@
+/* Services Page Styles */
+
+.services-page {
+  width: 100%;
+}
+
+/* Page Header */
+.services-header {
+  background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.services-header h1 {
+  color: white;
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.services-header p {
+  color: var(--accent-light);
+  font-size: 1.25rem;
+  margin-bottom: 0;
+}
+
+/* Main Services */
+.main-services {
+  padding: 80px 20px;
+  background-color: var(--bg-light);
+}
+
+.services-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.service-detail-card {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.service-detail-card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-5px);
+}
+
+.service-detail-card.even {
+  direction: rtl;
+}
+
+.service-detail-card.even > * {
+  direction: ltr;
+}
+
+.service-number {
+  background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+  height: 300px;
+  text-align: center;
+}
+
+.service-info {
+  padding: 50px;
+}
+
+.service-info h3 {
+  color: var(--primary-color);
+  font-size: 1.75rem;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.service-info p {
+  color: var(--text-light);
+  margin-bottom: 25px;
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.service-benefits {
+  list-style: none;
+  margin-bottom: 30px;
+}
+
+.service-benefits li {
+  color: var(--text-dark);
+  padding: 10px 0;
+  font-weight: 500;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.service-benefits li:last-child {
+  border-bottom: none;
+}
+
+.service-btn {
+  background-color: var(--accent-color);
+  color: white;
+  padding: 12px 30px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-transform: uppercase;
+  border: 2px solid var(--accent-color);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.service-btn:hover {
+  background-color: white;
+  color: var(--accent-color);
+  transform: translateY(-2px);
+}
+
+/* Process Section */
+.process-section {
+  padding: 80px 20px;
+  background-color: white;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.process-section h2 {
+  text-align: center;
+  margin-bottom: 3rem;
+  color: var(--primary-color);
+}
+
+.process-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 40px;
+}
+
+.step {
+  text-align: center;
+  padding: 40px 30px;
+  background-color: var(--bg-light);
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.step:hover {
+  background-color: white;
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-5px);
+}
+
+.step-number {
+  display: inline-block;
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.step h4 {
+  color: var(--primary-color);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+.step p {
+  color: var(--text-light);
+  margin-bottom: 0;
+}
+
+/* Specializations */
+.specializations {
+  background-color: var(--bg-light);
+  padding: 80px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.specializations h2 {
+  text-align: center;
+  margin-bottom: 3rem;
+  color: var(--primary-color);
+}
+
+.specs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+}
+
+.spec-item {
+  background-color: white;
+  padding: 40px 30px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: var(--shadow-md);
+  transition: all 0.3s ease;
+  border-top: 5px solid var(--accent-color);
+}
+
+.spec-item:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-lg);
+}
+
+.spec-icon {
+  font-size: 3.5rem;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.spec-item h4 {
+  color: var(--primary-color);
+  margin-bottom: 10px;
+}
+
+.spec-item p {
+  color: var(--text-light);
+  margin-bottom: 0;
+}
+
+/* Why Choose Section */
+.why-choose {
+  padding: 80px 20px;
+  background-color: white;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.why-choose h2 {
+  text-align: center;
+  margin-bottom: 3rem;
+  color: var(--primary-color);
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.benefit {
+  background-color: var(--bg-light);
+  padding: 30px;
+  border-radius: 10px;
+  border-left: 5px solid var(--accent-color);
+  transition: all 0.3s ease;
+}
+
+.benefit:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateX(5px);
+}
+
+.benefit h4 {
+  color: var(--primary-color);
+  margin-bottom: 15px;
+}
+
+.benefit p {
+  color: var(--text-light);
+  margin-bottom: 0;
+  font-size: 0.95rem;
+}
+
+/* CTA Section */
+.services-cta {
+  background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.services-cta h2 {
+  color: white;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.services-cta p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.cta-button {
+  background-color: var(--accent-color);
+  color: white;
+  padding: 15px 50px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-transform: uppercase;
+  border: 2px solid var(--accent-color);
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.cta-button:hover {
+  background-color: white;
+  color: var(--accent-color);
+  transform: translateY(-3px);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .service-detail-card {
+    grid-template-columns: 1fr;
+  }
+
+  .service-number {
+    height: 200px;
+  }
+
+  .service-info {
+    padding: 30px;
+  }
+
+  .process-steps,
+  .specs-grid,
+  .benefits-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .services-header h1 {
+    font-size: 2rem;
+  }
+
+  .main-services,
+  .process-section,
+  .specializations,
+  .why-choose,
+  .services-cta {
+    padding: 50px 20px;
+  }
+
+  .service-detail-card {
+    grid-template-columns: 1fr;
+  }
+
+  .service-info {
+    padding: 25px;
+  }
+
+  .services-cta h2 {
+    font-size: 1.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .service-info {
+    padding: 20px;
+  }
+
+  .step,
+  .spec-item,
+  .benefit {
+    padding: 20px;
+  }
+
+  .step-number {
+    width: 60px;
+    height: 60px;
+    font-size: 1.75rem;
+  }
+}
